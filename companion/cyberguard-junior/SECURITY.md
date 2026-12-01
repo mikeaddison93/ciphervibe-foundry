@@ -1,0 +1,2 @@
+# Security policy
+CyberGuard Junior is a teaching example operating only on local fictional events. It is **not** suitable for production monitoring, autonomous incident response, or unrestricted handling of sensitive logs. Do not submit real logs in public issues. If you find a security flaw, contact the repository owner privately (configure GitHub private vulnerability reporting before publication).

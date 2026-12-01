@@ -1,0 +1,9 @@
+{"event_id": "A1", "timestamp": "2026-01-01T12:00:00Z", "account": "ada-demo", "action": "login", "outcome": "failure", "source_ip": "192.0.2.10", "role": "user"}
+{"event_id": "A2", "timestamp": "2026-01-01T12:01:00Z", "account": "ada-demo", "action": "login", "outcome": "failure", "source_ip": "192.0.2.10", "role": "user"}
+{"event_id": "A3", "timestamp": "2026-01-01T12:02:00Z", "account": "ada-demo", "action": "login", "outcome": "failure", "source_ip": "192.0.2.10", "role": "user"}
+{"event_id": "A4", "timestamp": "2026-01-01T12:03:00Z", "account": "ada-demo", "action": "login", "outcome": "failure", "source_ip": "192.0.2.10", "role": "user"}
+{"event_id": "A5", "timestamp": "2026-01-01T12:10:00Z", "account": "ada-demo", "action": "login", "outcome": "failure", "source_ip": "192.0.2.10", "role": "user"}
+{"event_id": "B1", "timestamp": "2026-01-01T14:00:00Z", "account": "admin-demo", "action": "admin-login", "outcome": "failure", "source_ip": "198.51.100.22", "role": "admin"}
+{"event_id": "B2", "timestamp": "2026-01-01T14:01:00Z", "account": "admin-demo", "action": "admin-login", "outcome": "failure", "source_ip": "198.51.100.22", "role": "admin"}
+{"event_id": "B3", "timestamp": "2026-01-01T14:02:00Z", "account": "admin-demo", "action": "admin-login", "outcome": "failure", "source_ip": "198.51.100.22", "role": "admin"}
+{"event_id": "B4", "timestamp": "2026-01-01T14:03:00Z", "account": "admin-demo", "action": "admin-login", "outcome": "success", "source_ip": "198.51.100.22", "role": "admin"}
